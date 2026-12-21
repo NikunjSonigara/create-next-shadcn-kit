@@ -5,6 +5,18 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.0] - 2026-12-21
+
+### Added
+
+- **Form handling and schema validation are now part of the setup.** Two new
+  prompts (and flags `--form=<react-hook-form|formik|none>`,
+  `--validation=<zod|yup|none>`) install your form stack into the generated
+  project. React Hook Form additionally gets `@hookform/resolvers` when a
+  validation library is chosen, so the two are wired together out of the box;
+  Formik reads Yup schemas natively. Picking Formik with Zod prints a note that
+  an adapter is needed. `--yes` defaults to React Hook Form + Zod.
+
 ## [0.3.3] - 2026-07-14
 
 ### Added
