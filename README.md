@@ -26,7 +26,8 @@ npx create-next-shadcn-kit my-app
 2. Runs `shadcn@latest init` inside the new project.
 3. Pre-installs the shadcn components you selected.
 4. Wires up state management — **Redux Toolkit** (default) or **Zustand**, with a sample store and (for Redux) a `<Providers>` wrapper already mounted in `app/layout`.
-5. (Optional) Sets up **Husky + lint-staged + Prettier** with a pre-commit hook that runs `eslint --fix` and `prettier --write` on staged files.
+5. Installs your form stack — **React Hook Form** (default) or **Formik** — and schema validation — **Zod** (default) or **Yup**; React Hook Form also gets `@hookform/resolvers` to bridge the two.
+6. (Optional) Sets up **Husky + lint-staged + Prettier** with a pre-commit hook that runs `eslint --fix` and `prettier --write` on staged files.
 
 You skip the "install Next → read shadcn docs → run a second init → add components one by one" ritual.
 
@@ -39,6 +40,8 @@ You skip the "install Next → read shadcn docs → run a second init → add co
 | `--npm` / `--pnpm` / `--yarn` / `--bun` | Pick your package manager           |
 | `--no-husky`                            | Skip Husky + lint-staged setup      |
 | `--state=<lib>`                         | `redux` (default), `zustand`, `none`|
+| `--form=<lib>`                          | `react-hook-form` (default), `formik`, `none` |
+| `--validation=<lib>`                    | `zod` (default), `yup`, `none`      |
 | `-v, --version`                         | Print version                       |
 | `-h, --help`                            | Show help                           |
 
